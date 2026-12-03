@@ -72,19 +72,35 @@ border-radius: 10px;
 }
 
 .marche{
-    width: 9Opx;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+
 }
-.text marche{
-    font-size: 35px;
-    color: #263746;
+.text-marche{
+    margin-top: 30px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+   
 }
-.gomycode{
-    padding: 15px;
-    border:1px solid #ddd ;
-    border-radius: 20px;
-    margin-bottom: 80px;
+.gomycode p{
+    padding: 25px;
+    border:1px solid orangered ;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background-image: none;
+}
+
+.homme{
+    width: 400px;
+    height: 400px;
 }
 .image{
-    width:100% ;
-    height: auto;
+    background-image: url(img/bg.png);
+    /* background-color: aqua; */
+    width: 650px;
+    display: flex;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-position: center;
 }
